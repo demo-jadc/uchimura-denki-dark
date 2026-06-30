@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>内村電機工務店｜島根の街に、灯をともす。</title>
+<meta name="description" content="内村電機工務店は1934年から島根全域で、電気・送電・配電・通信・水道・空調の工事を通じて暮らしの裏側を支えてきました。電気を通じて、明るいまちづくりを。" />
+<link rel="stylesheet" href="style.css?v=17" />
+<link rel="stylesheet" href="scroll.css?v=3" />
+<link rel="stylesheet" href="night.css?v=15" />
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<!-- モバイル上部バー -->
+<header class="topbar">
+  <div class="topbar__logo">内村<b>電機</b>工務店</div>
+  <button class="topbar__burger" id="burger" aria-label="メニュー"><span></span><span></span><span></span></button>
+</header>
+
+<div class="layout">
+
+  <!-- ============ S0 左サイド固定ナビ ============ -->
+  <nav class="sidenav">
+    <a href="index.html" class="sidenav__logo">
+      <span class="sidenav__logo-ja">内村<b>電機</b>工務店</span>
+      <span class="sidenav__logo-en">Uchimura Denki · Since 1934</span>
+    </a>
+    <div class="sidenav__menu">
+      <a class="sidenav__item is-current" href="index.html"><span>ホーム</span><span class="no">00</span></a>
+      <a class="sidenav__item" href="about.html"><span>私たちについて</span><span class="no">01</span></a>
+      <a class="sidenav__item" href="business.html"><span>事業内容</span><span class="no">02</span></a>
+      <a class="sidenav__item" href="works.html"><span>施工実績</span><span class="no">03</span></a>
+      <a class="sidenav__item" href="network.html"><span>拠点ネットワーク</span><span class="no">04</span></a>
+      <a class="sidenav__item" href="recruit.html"><span>採用情報</span><span class="no">05</span></a>
+      <a class="sidenav__item" href="quality.html"><span>品質・ISO</span><span class="no">06</span></a>
+      <a class="sidenav__item" href="contact.html"><span>お問い合わせ</span><span class="no">07</span></a>
+    </div>
+    <div class="sidenav__spacer"></div>
+    <a href="recruit.html" class="sidenav__cta">採用情報を見る</a>
+    <div class="sidenav__tel">採用・お問い合わせ<b>0853-23-1155</b></div>
+  </nav>
+
+  <main class="main">
+
+    <!-- ============ S1 ファーストビュー：液体金属（夜の島根に、電気が流れる） ============ -->
+    <section class="nfv" id="fv">
+      <div class="nfv__en" aria-hidden="true">UCHIMURA<br />ELECTRIC</div>
+      <svg class="nfv__line" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <path class="base"  d="M-20 660 H 430 L 500 590 H 880 L 950 700 H 1460" pathLength="1"/>
+        <path class="pulse" d="M-20 660 H 430 L 500 590 H 880 L 950 700 H 1460" pathLength="1"/>
+        <circle class="node" cx="430" cy="660" r="3"/><circle class="node" cx="500" cy="590" r="3"/>
+        <circle class="node" cx="880" cy="590" r="3"/><circle class="node" cx="950" cy="700" r="3"/>
+      </svg>
+      <canvas id="blob"></canvas>
+      <div class="nfv__copy">
+        <p class="nfv__since" data-reveal style="transition-delay:.25s">SINCE 1934 — SHIMANE, JAPAN</p>
+        <h1 class="nfv__title" data-reveal style="transition-delay:.4s">島根の街に、<br /><span class="t-glow">灯</span>をともす<span class="dot">。</span></h1>
+        <p class="nfv__lead" data-reveal style="transition-delay:.6s">電気を通じて、明るいまちづくりを。<br />内村電機工務店は1934年から、島根の暮らしの裏側を支えています。</p>
+      </div>
+      <div class="nfv__hud hud--tl" data-reveal style="transition-delay:.8s">EST. 1934 / IZUMO</div>
+      <div class="nfv__hud hud--tr" data-reveal style="transition-delay:.8s">35.36&#176;N&nbsp;&nbsp;132.75&#176;E</div>
+      <ul class="nfv__stats" data-reveal style="transition-delay:.75s">
+        <li><span class="num"><span class="count" data-to="1934">0</span></span><span class="label">SINCE</span></li>
+        <li><span class="num"><span class="count" data-to="92">0</span></span><span class="label">YEARS</span></li>
+        <li><span class="num"><span class="count" data-to="7">0</span></span><span class="label">BASES</span></li>
+        <li><span class="num"><span class="count" data-to="128">0</span></span><span class="label">STAFF</span></li>
+      </ul>
+      <div class="nfv__scroll" data-reveal style="transition-delay:.9s"><span>SCROLL</span><i></i></div>
+    </section>
+
+    <!-- ============ S2 理念ステートメント ============ -->
+    <section class="section statement reveal" id="statement">
+      <div class="wave-top"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0,42 C360,4 560,108 840,112 C1110,116 1260,48 1440,36 L1440,130 L0,130 Z" fill="#090C12"/></svg></div>
+      <p class="statement__big">家の明かりも、<br />病院の灯も、まちの夜も<span class="dot">。</span><br />その裏側には、いつも<br />一本の「線」があります<span class="dot">。</span></p>
+      <p class="statement__sub">内村電機工務店は九十二年、<br />島根のその線を、絶やさず守ってきました。</p>
+    </section>
+
+    <!-- ============ S3 6事業ベントグリッド ============ -->
+    <section class="section business reveal">
+      <div class="wave-top"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0,42 C360,4 560,108 840,112 C1110,116 1260,48 1440,36 L1440,130 L0,130 Z" fill="#0E1219"/></svg></div>
+      <p class="section__label">Business</p>
+      <h2 class="section__title">島根の暮らしを支える、6つの仕事<span class="dot">。</span></h2>
+      <div class="biz-grid">
+        <a class="biz-card is-hero" data-en="SOEN" href="business.html">
+          <div class="biz-card__ph" style="background-image:url('assets/night/biz-n-soden.jpg')"></div>
+          <div class="biz-card__no">02</div>
+          <div><div class="biz-card__name">送電線工事</div><p class="biz-card__desc">高さ80メートルの鉄塔の上で、島根全域に電気を届ける動脈をつなぐ。内村の原点であり、最も誇る現場。</p></div>
+        </a>
+        <a class="biz-card" data-en="DENKI" href="business.html"><div class="biz-card__ph" style="background-image:url('assets/night/biz-n-denki.jpg')"></div><div class="biz-card__no">01</div><div class="biz-card__name">電気工事</div></a>
+        <a class="biz-card" data-en="HAIDEN" href="business.html"><div class="biz-card__ph" style="background-image:url('assets/night/biz-n-haiden.jpg')"></div><div class="biz-card__no">03</div><div class="biz-card__name">配電線工事</div></a>
+        <a class="biz-card" data-en="TSUSHIN" href="business.html"><div class="biz-card__ph" style="background-image:url('assets/night/biz-n-tsushin.jpg')"></div><div class="biz-card__no">04</div><div class="biz-card__name">電気通信工事</div></a>
+        <a class="biz-card" data-en="SUIDO" href="business.html"><div class="biz-card__ph" style="background-image:url('assets/night/biz-n-suido.jpg')"></div><div class="biz-card__no">05</div><div class="biz-card__name">水道施設工事</div></a>
+        <a class="biz-card" data-en="KUCHO" href="business.html"><div class="biz-card__ph" style="background-image:url('assets/night/biz-n-kucho.jpg')"></div><div class="biz-card__no">06</div><div class="biz-card__name">給排水・空調設備</div></a>
+      </div>
+    </section>
+
+    <!-- ============ S4 施工実績 ============ -->
+    <section class="section works reveal">
+      <div class="wave-top"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0,42 C360,4 560,108 840,112 C1110,116 1260,48 1440,36 L1440,130 L0,130 Z" fill="#090C12"/></svg></div>
+      <p class="section__label">Works</p>
+      <h2 class="section__title">島根の、大きな建物の灯は、<br />私たちが点けました<span class="dot">。</span></h2>
+      <div class="works-grid">
+        <a class="work-card" href="works.html">
+          <div class="work-card__media ph" style="background-image:url('assets/photos/p11.jpg')"><span class="tag">公共・電気設備</span></div>
+          <div class="work-card__body"><div class="work-card__name">出雲市新庁舎</div><div class="work-card__meta">2018 ／ 電気設備工事 ／ 国交大臣顕彰</div></div>
+        </a>
+        <a class="work-card" href="works.html">
+          <div class="work-card__media ph" style="background-image:url('assets/photos/p15.jpg')"><span class="tag">医療・電気空調</span></div>
+          <div class="work-card__body"><div class="work-card__name">島根県立中央病院 ほか</div><div class="work-card__meta">電気・空調設備 ／ 医療インフラ</div></div>
+        </a>
+        <a class="work-card" href="works.html">
+          <div class="work-card__media ph" style="background-image:url('assets/photos/p21.jpg')"><span class="tag">送電・配電</span></div>
+          <div class="work-card__body"><div class="work-card__name">中国電力ネットワーク 送電線工事</div><div class="work-card__meta">送電・配電設備 ／ 感謝状受領</div></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ S5 拠点ネットワーク（島根マップ） ============ -->
+    <section class="section network reveal">
+      <div class="wave-top"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0,42 C360,4 560,108 840,112 C1110,116 1260,48 1440,36 L1440,130 L0,130 Z" fill="#0D1119"/></svg></div>
+      <p class="section__label" style="color:var(--lamp)">Network</p>
+      <h2 class="section__title" style="color:var(--warm-white)">夜になっても、<br />島根のどこかに灯はある<span class="dot" style="color:var(--lamp)">。</span></h2>
+      <p style="color:rgba(247,243,236,0.72);max-width:30em">本社（出雲）と六つの営業所。県東の松江から、県西の津和野まで。<br />島根のどこで灯が落ちても、駆けつけられる距離に、私たちはいます。</p>
+      <div class="network__stage">
+        <img src="assets/shimane.png" alt="島根県全域の地図" class="network__shimane" />
+        <svg class="network__map" viewBox="0 0 1200 655" id="shimaneMap" preserveAspectRatio="xMidYMid meet">
+          <g id="mapDots"></g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ S6 採用バナー ============ -->
+    <section class="recruit-banner section reveal">
+      <div class="wave-top"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0,42 C360,4 560,108 840,112 C1110,116 1260,48 1440,36 L1440,130 L0,130 Z" fill="#5E140E"/></svg></div>
+      <h2 class="recruit-banner__title">島根に、灯をともす人に<br />なりませんか<span class="dot" style="color:#fff">。</span></h2>
+      <a href="recruit.html" class="recruit-banner__btn">採用情報を見る →</a>
+    </section>
+
+    <!-- ============ S7 新着情報 ============ -->
+    <section class="section news reveal">
+      <div class="wave-top"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0,42 C360,4 560,108 840,112 C1110,116 1260,48 1440,36 L1440,130 L0,130 Z" fill="#0E1219"/></svg></div>
+      <p class="section__label">News</p>
+      <h2 class="section__title">新着情報<span class="dot">。</span></h2>
+      <div class="news-list">
+        <a class="news-row"><span class="date">2026.05.20</span><span class="cat">施工</span><span class="txt">中国電力ネットワーク 送電線工事の竣工報告を掲載しました</span></a>
+        <a class="news-row"><span class="date">2026.04.18</span><span class="cat">採用</span><span class="txt">2027年度 新卒採用エントリーの受付を開始しました</span></a>
+        <a class="news-row"><span class="date">2026.03.06</span><span class="cat">お知らせ</span><span class="txt">ISO9001 定期審査を完了。品質マネジメントを継続更新しています</span></a>
+      </div>
+    </section>
+
+    <!-- ============ S8 フッター ============ -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand-ja">内村<b>電機</b>工務店</div>
+          <div class="footer__brand-en">Uchimura Denki Komuten · Since 1934 · Izumo, Shimane</div>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col"><span class="h">会社</span><a href="about.html">私たちについて</a><a href="works.html">施工実績</a><a href="quality.html">品質・ISO</a></div>
+          <div class="footer__col"><span class="h">事業</span><a href="business.html">事業内容</a><a href="network.html">拠点ネットワーク</a></div>
+          <div class="footer__col"><span class="h">採用・連絡</span><a href="recruit.html">採用情報</a><a href="contact.html">お問い合わせ</a></div>
+        </div>
+      </div>
+      <div class="footer__copy">島根県出雲市今市町1154-10 ／ 建設業許可 島根県知事許可 ／ ISO9001 認証取得 ／ © 1934–2026 Uchimura Denki Komuten. All rights reserved.</div>
+    </footer>
+
+  </main>
+</div>
+
+<a href="recruit.html" class="mobile-cta">採用情報を見る</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="scroll.js?v=4"></script>
+<script src="main.js?v=15"></script>
+<script type="module" src="fv-cyber.js?v=2"></script>
+</body>
+</html>
